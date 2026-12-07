@@ -39,6 +39,44 @@ The original dataset consists of 1,638 narratives, including 819 human-written m
 5. Configure your API credentials securely.
 6. Run the relevant notebooks in numerical order.
 
+## Data Requirements
+
+The notebooks use the original dataset associated with the paper *Are Large Language Models Capable of Generating Human-Level Narratives?* and the NRC Valence, Arousal, and Dominance (NRC-VAD) Lexicon.
+
+The following input files are required:
+
+- `ground_truth_arc.json`
+- `ground_truth_tp.json`
+- `narratives.json`
+- `NRC-VAD-Lexicon.txt`
+
+Place these files in `NLP_Final_Project/data/original/` in Google Drive.
+
+The notebooks use `/content/drive/MyDrive/NLP_Final_Project` as the project directory. Modify this path if necessary.
+
+## Dependencies
+
+- openai
+- google-genai
+- google-auth
+- jedi
+- numpy
+- pandas
+- scikit-learn
+- matplotlib
+- seaborn
+- tqdm
+
+## API Configuration
+
+Configure the following credentials using Google Colab Secrets:
+
+- `OPENAI_API_KEY` (for notebook 00)
+- `GEMINI_API_KEY` (for the Gemini experiments)
+
+Users must provide their own API credentials.
+
+
 ## Author
 
 Maede Razavi
