@@ -54,6 +54,16 @@ Place these files in `NLP_Final_Project/data/original/` in Google Drive.
 
 The notebooks use `/content/drive/MyDrive/NLP_Final_Project` as the project directory. Modify this path if necessary.
 
+## Data Sources
+
+The original datasets are not included in this repository. They can be obtained from the following official sources:
+
+- Original paper: https://aclanthology.org/2024.emnlp-main.978/
+- Original code and dataset: https://github.com/PlusLabNLP/Narrative-Discourse
+- NRC-VAD Lexicon: https://saifmohammad.com/WebPages/nrc-vad.html
+
+Please follow the licensing and usage conditions of the original data providers.
+
 ## Dependencies
 
 - openai
